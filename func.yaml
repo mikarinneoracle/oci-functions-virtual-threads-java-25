@@ -1,0 +1,5 @@
+schema_version: 20180708
+name: functions-virtual-threads
+version: 0.0.15
+runtime: docker
+cmd: com.example.fn.HelloFunction::handleRequest
